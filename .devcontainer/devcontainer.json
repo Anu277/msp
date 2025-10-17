@@ -1,0 +1,13 @@
+{
+  "name": "MSP Backend",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "msp-backend",
+  "workspaceFolder": "/app",
+  "forwardPorts": [8000, 5432],
+  "postCreateCommand": "echo 'Backend ready!'",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  }
+}
