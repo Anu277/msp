@@ -1,0 +1,14 @@
+image:
+  file: .gitpod.Dockerfile
+
+ports:
+  - port: 8000
+    onOpen: open-preview
+    name: Backend API
+  - port: 5432
+    onOpen: ignore
+    name: PostgreSQL
+
+tasks:
+  - name: Start Backend Services
+    command: docker-compose up --build
